@@ -1,10 +1,11 @@
 import React from 'react';
-import { useParams } from 'react-router';
+import { useLoaderData, useParams } from 'react-router';
 
 const BookDetails = () => {
 
 
     const {id}=useParams();
+    const data=useLoaderData();
 
     return (
         <div>

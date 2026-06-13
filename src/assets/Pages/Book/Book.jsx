@@ -37,7 +37,6 @@ const Book = ({bookData}) => {
       <div className="badge badge-outline">{rating} <FaStar></FaStar></div>
     </div>
     <div className="card-actions justify-end">
-      <button className="btn btn-primary">Buy Now</button>
     </div>
   </div>
 </div>
