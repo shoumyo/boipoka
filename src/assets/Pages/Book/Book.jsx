@@ -13,7 +13,7 @@ const Book = ({bookData}) => {
        <Link to={`/bookDetails/${bookId}`}>
         <div className="card bg-base-100 w-96 shadow-sm p-6">
     <figure className='p-4 bg-gray-100 w-2/3 mx-auto'>
-    <img className='h-[166px]'
+    <img className='h-41.5'
       src={image}
       alt="book" />
     </figure>
