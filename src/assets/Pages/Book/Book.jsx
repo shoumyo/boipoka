@@ -29,7 +29,6 @@ const Book = ({bookData}) => {
     <div className='badge badge-secondary'>{yearOfPublishing}</div>
     </div>
     <br />
-    <p><small>{review}</small></p>
     <br />
     <p>Publised by <b>{publisher}</b></p>
     <div className='border-t border-dashed'></div>
