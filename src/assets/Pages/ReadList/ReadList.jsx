@@ -1,8 +1,12 @@
 import React from 'react';
+import { useLoaderData } from 'react-router';
 import { Tab, Tabs, TabList, TabPanel } from 'react-tabs';
 import 'react-tabs/style/react-tabs.css';
 
 const ReadList = () => {
+
+    const data=useLoaderData();
+    
     return (
         <div>
             <Tabs>
